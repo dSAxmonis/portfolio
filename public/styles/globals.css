@@ -645,6 +645,8 @@ footer {
   backdrop-filter: blur(8px);
   overflow-y: visible;
   margin-bottom: var(--margin-small);
+  position: relative;
+  z-index: 20;
 
   * {
     color: var(--subtle);
@@ -662,7 +664,7 @@ footer {
   margin-left: calc(50% - 50vw);
   margin-bottom: -10px;
   pointer-events: none;
-  z-index: -1;
+  z-index: 10;
 }
 
 .writings-card {
@@ -1395,12 +1397,18 @@ a.os-card.card:hover {
   font-size: 0.9rem;
 }
 
+.section-about {
+  position: relative;
+  margin-bottom: var(--margin);
+}
+
 /* Profiles row in Hero */
 .hero-profiles-row {
   display: flex;
   flex-wrap: wrap;
   gap: 0.6rem;
   margin-top: var(--margin);
+  margin-bottom: var(--margin-large);
 }
 
 .hero-profile-chip {
