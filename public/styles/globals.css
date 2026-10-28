@@ -1399,16 +1399,7 @@ a.os-card.card:hover {
 
 .section-about {
   position: relative;
-  margin-bottom: var(--margin);
-}
-
-/* Profiles row in Hero */
-.hero-profiles-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.6rem;
-  margin-top: var(--margin);
-  margin-bottom: var(--margin-large);
+  margin-bottom: 0;
 }
 
 .hero-profile-chip {
