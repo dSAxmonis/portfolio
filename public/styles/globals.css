@@ -844,7 +844,7 @@ a.os-card.card:hover {
 .section-divider {
   --mask-image: linear-gradient(to top, transparent 0%, var(--bg) 150%);
 
-  width: calc(100% + var(--margin) * 2);
+  width: auto;
   height: 3rem;
   background-color: var(--bg-subtle);
   background-size: 0.6rem 0.6rem;
@@ -857,7 +857,10 @@ a.os-card.card:hover {
   );
   -webkit-mask-image: var(--mask-image);
   mask-image: var(--mask-image);
-  margin: 0 calc(var(--margin) * -1);
+  margin-left: calc(var(--margin) * -1);
+  margin-right: calc(var(--margin) * -1);
+  margin-top: 0;
+  margin-bottom: 0;
 }
 
 #section-divider-footer {
