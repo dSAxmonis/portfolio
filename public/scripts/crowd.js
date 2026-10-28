@@ -164,8 +164,23 @@ function init() {
   // resize also (re)populates the stage
   resize();
 
+  // Disable GSAP lag smoothing so animations track real-world time continuously
+  // and do not pause, freeze, or hitch when switching tabs or windows
+  gsap.ticker.lagSmoothing(false);
   gsap.ticker.add(render);
+
   window.addEventListener("resize", resize);
+
+  // Instantly paint when tab becomes visible or window gains focus so there is zero visual pause
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden) {
+      render();
+    }
+  });
+
+  window.addEventListener("focus", () => {
+    render();
+  });
 }
 
 function createPeeps() {
@@ -215,7 +230,9 @@ function initCrowd() {
 }
 
 function addPeepToCrowd() {
+  if (!availablePeeps.length) return null;
   const peep = removeRandomFromArray(availablePeeps);
+  if (!peep) return null;
   const walk = getRandomFromArray(walks)({
     peep,
     props: resetPeep({
