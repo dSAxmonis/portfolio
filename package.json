@@ -1,0 +1,19 @@
+{
+  "name": "monis-portfolio",
+  "version": "1.0.0",
+  "description": "Monis's personal portfolio website - Full Stack & AI Software Engineer.",
+  "source": "pages/index.html",
+  "scripts": {
+    "dev": "alvu --serve",
+    "build": "alvu"
+  },
+  "keywords": [
+    "portfolio",
+    "full-stack",
+    "ai",
+    "react",
+    "node"
+  ],
+  "author": "Monis",
+  "license": "ISC"
+}
