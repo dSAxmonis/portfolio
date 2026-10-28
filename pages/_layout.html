@@ -23,20 +23,17 @@
     />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta
-      property="og:image"
-      content="/images/og-banner.jpg"
-    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Monis Portfolio" />
+    <meta property="og:image" content="/images/og-banner.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="twitter:card" content="summary_large_image" />
-    <meta
-      property="twitter:image"
-      content="/images/og-banner.jpg"
-    />
+    <meta property="twitter:image" content="/images/og-banner.jpg" />
 
     {{if .Data.html }}
     <meta name="title" content="{{.Data.html.title}}" />
     <meta name="description" content="{{.Data.html.description}}" />
-    <meta property="og:type" content="website" />
     <meta property="og:url" content="{{.Data.html.open_graph.url}}" />
     <meta property="og:title" content="{{.Data.html.title}}" />
     <meta property="og:description" content="{{.Data.html.description}}" />
@@ -44,11 +41,16 @@
     <meta property="twitter:url" content="{{.Data.html.open_graph.url}}" />
     <meta property="twitter:title" content="{{.Data.html.title}}" />
     <meta property="twitter:description" content="{{.Data.html.description}}" />
-    <meta property="twitter:image" content="{{.Data.html.open_graph.img}}" />
     {{else}}
     <meta name="title" content="Monis | Full Stack & AI Engineer" />
     <meta
       name="description"
+      content="Monis - Full Stack & AI Software Engineer based in Delhi, India. Building scalable web systems, GenAI pipelines, and real-time platforms."
+    />
+    <meta property="og:url" content="/" />
+    <meta property="og:title" content="Monis | Full Stack & AI Engineer" />
+    <meta
+      property="og:description"
       content="Monis - Full Stack & AI Software Engineer based in Delhi, India. Building scalable web systems, GenAI pipelines, and real-time platforms."
     />
 
