@@ -16,18 +16,4 @@ A minimal, ultra-fast personal portfolio website built with HTML, Vanilla JavaSc
 - **Experience**: Full Stack Internship at Easy Image Editing, Academic details at NSUT Delhi, and leadership contributions.
 - **Contact**: Direct email (`monis.ug23@nsut.ac.in`), phone, and socials.
 
-## Running Locally
 
-Build the site to `dist`:
-
-```sh
-./bin/alvu
-```
-
-Or run the local development server:
-
-```sh
-./bin/alvu -serve -port 3000
-```
-
-Open `http://localhost:3000` in your browser.
