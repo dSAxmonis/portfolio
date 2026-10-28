@@ -1,7 +1,10 @@
 #!/usr/bin/env bash 
-
 set -euxo pipefail
 
 mkdir -p ./bin
-make install
-make build
+if [ ! -f ./bin/alvu ]; then
+  curl -sLf https://goblin.run/github.com/barelyhuman/alvu | PREFIX=./bin sh
+  chmod +x ./bin/alvu
+fi
+
+./bin/alvu

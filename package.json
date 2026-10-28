@@ -4,8 +4,8 @@
   "description": "Monis's personal portfolio website - Full Stack & AI Software Engineer.",
   "source": "pages/index.html",
   "scripts": {
-    "dev": "alvu --serve",
-    "build": "alvu"
+    "dev": "./bin/alvu -serve",
+    "build": "bash scripts/vercel"
   },
   "keywords": [
     "portfolio",
